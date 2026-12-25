@@ -1,0 +1,18 @@
+node_modules/
+dist/
+release/
+
+# Unity working files and local Windows builds
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Builds/
+/MemoryCaptures/
+/Recordings/
+/.vs/
+/*.csproj
+/*.sln
+/*.slnx
+/Editor.log
